@@ -69,3 +69,19 @@
 .love-footer span{color:#b47182;font-size:15px;margin-left:3px}
 :root[data-theme="dark"] .love-footer span{color:#f3bec8}
 @media(max-width:760px){.love-footer{padding:16px 8px 22px;margin-top:13px}.intro-panel p.love-message{margin-top:12px}}
+
+
+/* Little pixel dog study companion. All styling is additive to the existing theme. */
+.dog-toggle{appearance:none;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:9px 11px;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:background .18s,border-color .18s}
+.dog-toggle:hover{background:var(--surface-alt)}
+.dog-toggle:focus-visible{outline:3px solid #8b93a3;outline-offset:2px}
+.dog-toggle[aria-pressed="false"]{opacity:.72}
+.pixel-dog{position:fixed;left:0;top:0;width:54px;height:44px;z-index:9000;pointer-events:none;user-select:none;-webkit-user-select:none;will-change:transform;opacity:.98;transform:translate3d(0,0,0)}
+.pixel-dog img{width:54px;height:auto;display:block;image-rendering:pixelated;image-rendering:crisp-edges;filter:drop-shadow(0 2px 1px rgba(0,0,0,.12))}
+.pixel-dog img.facing-left{transform:scaleX(-1)}
+.pixel-dog-heart{position:absolute;left:19px;top:-9px;font-size:15px;color:#d18e9d;opacity:0;transform:translateY(4px) scale(.85);transition:opacity .3s ease,transform .3s ease;text-shadow:0 1px 2px rgba(0,0,0,.16)}
+.pixel-dog.pausing .pixel-dog-heart{opacity:1;transform:translateY(-4px) scale(1)}
+.pixel-dog[hidden]{display:none!important}
+@media(max-width:760px){.dog-toggle{font-size:11px;padding:8px 9px}.pixel-dog{width:42px;height:35px}.pixel-dog img{width:42px}}
+@media(max-width:390px){.dog-toggle{padding:7px 8px}.dog-toggle span:last-child{font-size:0}.dog-toggle span:last-child::after{content:'Dog';font-size:11px}}
+@media(prefers-reduced-motion:reduce){.pixel-dog,.pixel-dog-heart{transition:none!important;animation:none!important}.pixel-dog{will-change:auto}}

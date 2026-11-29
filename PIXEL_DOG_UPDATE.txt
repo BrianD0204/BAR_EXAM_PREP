@@ -1,0 +1,11 @@
+Bar Study Studio — Pixel Dog + I love you ❤️ browser tab
+
+Full package includes all regular site files, all 396 questions, the original MEE PDF, the countdown, gray theme and heart icon.
+
+The browser tab reads: I love you ❤️ — Bar Study Studio. The message also remains on the dashboard and footer.
+
+The pixel dog walks along viewport edges and occasionally rests near the tops of visible cards. Use the Dog On/Off button beside the dark-mode toggle to hide it. Reduced-motion preference is respected.
+
+For GitHub Pages: extract and upload all files from the complete ZIP into the existing repository root. Keep all filenames and commit; no domain changes are needed.
+
+The smaller ZIP contains only files to change/add if the prior Love Restored site is already deployed.

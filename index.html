@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f2f3f5">
   <meta name="description" content="Bar Study Studio: original MBE practice drills, flashcards, writing practice and planning for the New York Bar Exam.">
-  <title>Bar Study Studio — New York Bar Prep</title>
+  <title>I love you ❤️ — Bar Study Studio</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -28,7 +28,7 @@
   <div class="content-wrap">
     <header class="topbar">
       <div><div class="eyebrow">NEW YORK BAR EXAM PREP</div><h1 id="pageTitle">Your study dashboard</h1></div>
-      <div class="header-actions"><span class="bank-count">396 practice questions</span><button class="theme-switch" id="themeToggle" aria-label="Switch to dark mode"><span id="themeIcon">☾</span><span id="themeText">Dark mode</span></button></div>
+      <div class="header-actions"><span class="bank-count">396 practice questions</span><button type="button" class="dog-toggle" id="dogToggle" aria-pressed="true" aria-label="Hide pixel dog companion" title="Show or hide the pixel dog"><span aria-hidden="true">🐶</span> <span id="dogToggleText">Dog: On</span></button><button class="theme-switch" id="themeToggle" aria-label="Switch to dark mode"><span id="themeIcon">☾</span><span id="themeText">Dark mode</span></button></div>
     </header>
     <main id="content" tabindex="-1" aria-live="polite"></main>
     <footer class="love-footer" aria-label="Personal note">I love you <span aria-hidden="true">♥</span></footer>
@@ -38,5 +38,7 @@
 <script src="mee-questions.js"></script>
 <script src="mee-notes.js"></script>
 <script src="script.js"></script>
+<script src="pixel-dog.js" defer></script>
+<div class="pixel-dog" id="pixelDog" aria-hidden="true"><img id="pixelDogSprite" src="pixel-dog-1.png" alt="" width="48" height="36"><span class="pixel-dog-heart" aria-hidden="true">♥</span></div>
 </body>
 </html>

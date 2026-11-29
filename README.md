@@ -99,3 +99,13 @@ The sidebar logo uses `♥` in `index.html`, and the browser-tab icon is defined
 The dashboard countdown defaults to the first day of the **February 23–24, 2027** exam. It uses the visitor's local calendar date (so daylight-saving time does not change the number of days). To choose a different date, open **Study Planner → Target exam date**. The selection is saved to that browser and shown on the dashboard.
 
 To change the default for new visitors, edit `DEFAULT_EXAM_DATE = '2027-02-23'` near the top of `script.js`. For another two-day exam, also change the special two-day date label in `examCountdown()`. Changing only the JavaScript and CSS files on GitHub Pages does not erase saved practice progress.
+
+
+## Pixel dog study companion (new)
+A tiny original pixel-art dog walks around the screen edges and along the tops of visible study cards. It periodically rests and shows a tiny heart. The **Dog: On / Dog: Off** toggle next to the theme button remembers the preference in this browser. The dog never intercepts clicks or keyboard input. In reduced-motion mode it sits quietly in the lower-right corner.
+
+Upload `pixel-dog.js` and all four `pixel-dog-*.png` sprites along with `index.html` and `style.css` to your GitHub repository root. No external APIs or services are required. The existing study-progress storage key and questions are untouched.
+
+### Personal browser tab title
+
+The browser tab title is **I love you ❤️ — Bar Study Studio**. Change the `<title>` element in `index.html` to customize it. This is separate from the little heart favicon and the personal notes on the dashboard/footer.
