@@ -61,3 +61,11 @@
 .source-link:hover{opacity:.8}
 .flash-source{padding:12px 10px;text-align:center}
 @media(max-width:560px){.question-meta{display:flex;flex-wrap:wrap;gap:6px}.form-grid{grid-template-columns:1fr}.mee-intro .panel-head>.btn-row{width:100%}.mee-intro .panel-head>.btn-row .btn{flex:1}}
+
+/* A little personal note, visible on desktop and mobile. */
+.intro-panel p.love-message{font-size:15px;font-weight:750;letter-spacing:.15px;color:#fff!important;margin:16px 0 0}
+.love-message span{font-size:17px;margin-left:3px;color:#f3c5cc}
+.love-footer{text-align:center;padding:24px 10px 20px;margin-top:24px;color:var(--muted);font-size:13px;letter-spacing:.2px;font-weight:650}
+.love-footer span{color:#b47182;font-size:15px;margin-left:3px}
+:root[data-theme="dark"] .love-footer span{color:#f3bec8}
+@media(max-width:760px){.love-footer{padding:16px 8px 22px;margin-top:13px}.intro-panel p.love-message{margin-top:12px}}
